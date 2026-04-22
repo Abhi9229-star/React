@@ -1,0 +1,29 @@
+{
+  "users": [
+    {
+      "username": "ak96082@gmail.com",
+      "email": "anu841233ak@gmail.com",
+      "password": "0987654",
+      "id": "SWIoGhBH184"
+    },
+    {
+      "username": "Anan",
+      "email": "ay@gmail.com",
+      "password": "987654321",
+      "id": "KkTgdN47ARI"
+    },
+    {
+      "username": "ak9608122@gmail.com",
+      "email": "anu841233ak@gmail.com",
+      "password": "12345667",
+      "id": "hy4Na82j5V0"
+    },
+    {
+      "username": "Abhishek",
+      "email": "abhi@gmail.com",
+      "password": "0987654321",
+      "id": "q9GuOMLzAG4"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
